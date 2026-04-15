@@ -12,7 +12,6 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Membuat data dinamis (list of quests)
     final List<Quest> questList = [
       Quest(title: "Memberi Kekuatan", reward: "mendapatkan kekuatan"),
       Quest(title: "Kalahkan musush", reward: "Mendapatkan 300 Gold"),
