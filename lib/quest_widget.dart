@@ -23,7 +23,7 @@ class QuestWidget extends StatelessWidget {
             content: Text('Memulai Quest: ${quest.title}!'),
             duration: const Duration(seconds: 2),
             behavior: SnackBarBehavior.floating,
-            backgroundColor: Colors.deepPurpleAccent,
+            backgroundColor: const Color.fromARGB(255, 162, 162, 163),
           ),
         );
       },
@@ -46,10 +46,10 @@ class QuestWidget extends StatelessWidget {
               width: 100,
               height: 100,
               decoration: BoxDecoration(
-                color: Colors.purpleAccent.withAlpha(30),
+                color: const Color.fromARGB(255, 206, 204, 206).withAlpha(30),
                 borderRadius: BorderRadius.circular(10),
               ),
-              child: const Icon(Icons.task_alt, color: Colors.purpleAccent, size: 48),
+              child: const Icon(Icons.task_alt, color: Color.fromARGB(255, 173, 172, 173), size: 48),
             ),
             Expanded(
               child: Padding(
